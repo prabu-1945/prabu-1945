@@ -135,6 +135,11 @@ Rangkaian 15 praktikum Sistem Operasi di Linux/Ubuntu, plus video tutorial tenta
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0a0a,50:8b0000,100:d4af37&height=230&section=header&text=SOON&fontSize=52&fontColor=f5e6c8&fontAlignY=38&desc=%E2%9A%94%EF%B8%8F%20Builder%20of%20Code%20%E2%80%A2%20Conqueror%20of%20Deadlines%20%E2%9A%94%EF%B8%8F&descAlignY=60&descSize=17&animation=fadeIn" />
 </a>
 
+🗺️ CONQUEST MAP
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prabu-1945/prabu-1945/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/prabu-1945/prabu-1945/output/github-snake.svg" />
+</picture>
 ## 🤝 `JOIN MY ALLIANCE`
 
 <p align="center">
