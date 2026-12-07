@@ -129,19 +129,6 @@ Rangkaian 15 praktikum Sistem Operasi di Linux/Ubuntu, plus video tutorial tenta
 
 <p align="center"><b>👑 TOTAL KINGDOM POWER: 63 LEVEL • STILL EXPANDING ⚔️</b></p>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&bg_color=1a0f0a&title_color=d4af37&icon_color=c0392b&text_color=f5e6c8&custom_title=Kingdom%20Power" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&hide_border=true&bg_color=1a0f0a&title_color=d4af37&text_color=f5e6c8&custom_title=Army%20Strength" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=USERNAME&hide_border=true&background=1a0f0a&ring=d4af37&fire=c0392b&currStreakLabel=d4af37&sideLabels=f5e6c8&currStreakNum=f5e6c8&sideNums=f5e6c8&dates=b8a07a&stroke=4a1010" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&bg_color=1a0f0a&color=f5e6c8&line=d4af37&point=c0392b&area=true&area_color=8b0000&hide_border=true&custom_title=Campaign%20Activity" />
-</p>
-
 ## 🏆 `HALL OF HONOR`
 
 <a href="https://github.com/prabu-1945?tab=repositories">
