@@ -37,7 +37,7 @@
 |---|---|---|
 | 🛡️ **Infantry** | `Java` |  — OOP, enkapsulasi, pewarisan, polimorfisme, interface |
 | 🏹 **Archers** | `HTML` · `CSS` · `JavaScript` | — membangun tampilan web |
-| 🐎 **Cavalry** | `Laravel` · `PHP` | Pasukan cepat — MVC, controller, routing, Blade |
+| 🐎 **Cavalry** | `Laravel` · `PHP` | — MVC, controller, routing, Blade |
 | 💣 **Siege** | `Oracle SQL` · `MySQL` · `Oracle APEX` | — DDL, DML, TCL, JOIN, ERD |
 | 🔭 **Scouts** | `Cisco Packet Tracer` | — VLSM, static routing, WAN |
 | 🧱 **Builders** | `Linux / Ubuntu` | — shell, sistem operasi, keamanan OS |
