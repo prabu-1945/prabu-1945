@@ -132,7 +132,7 @@ Rangkaian 15 praktikum Sistem Operasi di Linux/Ubuntu, plus video tutorial tenta
 ## 🏆 `HALL OF HONOR`
 
 <a href="https://github.com/prabu-1945?tab=repositories">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0a0a,50:8b0000,100:d4af37&height=230&section=header&text=SOON&fontSize=52&fontColor=f5e6c8&fontAlignY=38&desc=%E2%9A%94%EF%B8%8F%20Builder%20of%20Code%20%E2%80%A2%20Conqueror%20of%20Deadlines%20%E2%9A%94%EF%B8%8F&descAlignY=60&descSize=17&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0a0a,50:8b0000,100:d4af37&height=230&section=header&text=SOON&fontSize=52&fontColor=f5e6c8&fontAlignY=38&desc=%E2%9A%94%EF%B8%8F%20%20of%20%20%E2%80%A2%20%20of%20%20%E2%9A%94%EF%B8%8F&descAlignY=60&descSize=17&animation=fadeIn" />
 </a>
 
 ## 🗺️ CONQUEST MAP
