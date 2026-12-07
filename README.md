@@ -1,6 +1,6 @@
 <!-- ======================= ROYAL BANNER ======================= -->
 <a href="https://github.com/prabu-1945?tab=repositories">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0a0a,50:8b0000,100:d4af37&height=230&section=header&text=Governor%20NAMA%20KAMU&fontSize=52&fontColor=f5e6c8&fontAlignY=38&desc=%E2%9A%94%EF%B8%8F%20Builder%20of%20Code%20%E2%80%A2%20Conqueror%20of%20Deadlines%20%E2%9A%94%EF%B8%8F&descAlignY=60&descSize=17&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0a0a,50:8b0000,100:d4af37&height=230&section=header&text=SANG%20PRABU&fontSize=52&fontColor=f5e6c8&fontAlignY=38&desc=%E2%9A%94%EF%B8%8F%20Builder%20of%20Code%20%E2%80%A2%20Conqueror%20of%20Deadlines%20%E2%9A%94%EF%B8%8F&descAlignY=60&descSize=17&animation=fadeIn" />
 </a>
 
 <p align="center">
@@ -55,7 +55,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🍜 Benteng KantinKu
+### 🍜 KantinKu
 `HTML` `CSS` `JS` `SQL`
 Website simulasi pemesanan makanan kantin kampus. Aku memimpin front **Menu** (daftar makanan/minuman, pilih menu, jumlah pesanan), sekaligus merancang **ERD** dan database (DDL + DML).
 
@@ -64,7 +64,7 @@ Website simulasi pemesanan makanan kantin kampus. Aku memimpin front **Menu** (d
 </td>
 <td width="50%" valign="top">
 
-### 📦 Gudang Persediaan — Laravel
+### 📦 — Laravel
 `Laravel` `PHP` `MySQL` `Blade`
 Aplikasi daftar barang dengan migration, model, controller, routing, dan view Blade (pola MVC).
 
@@ -75,7 +75,7 @@ Aplikasi daftar barang dengan migration, model, controller, routing, dan view Bl
 <tr>
 <td width="50%" valign="top">
 
-### 🚚 Jalur Dagang PT Nusantara Kirim Logistik
+### 🚚 PT Nusantara Kirim Logistik
 `Cisco Packet Tracer` `VLSM` `Routing`
 Rancangan jaringan perusahaan logistik (kampanye aliansi): subnetting VLSM, static routing antar router, dan topologi WAN.
 
@@ -95,7 +95,7 @@ Studi kasus optimasi alokasi layanan pengangkutan sampah dengan batas jam kerja,
 <tr>
 <td width="50%" valign="top">
 
-### ☕ Akademi Java OOP & JavaFX
+### ☕ Java OOP & JavaFX
 `Java` `NetBeans` `JavaFX`
 Rancangan program OOP (abstract class, interface, polimorfisme) dan pengenalan GUI dengan JavaFX.
 
@@ -104,7 +104,7 @@ Rancangan program OOP (abstract class, interface, polimorfisme) dan pengenalan G
 </td>
 <td width="50%" valign="top">
 
-### 🐧 Menara Linux — 15 Praktikum
+### 🐧 Linux — 15 Praktikum
 `Ubuntu` `Bash` `OS Security`
 Rangkaian 15 praktikum Sistem Operasi di Linux/Ubuntu, plus video tutorial tentang keamanan sistem operasi.
 
@@ -117,6 +117,17 @@ Rangkaian 15 praktikum Sistem Operasi di Linux/Ubuntu, plus video tutorial tenta
 ---
 
 ## 📜 `KINGDOM POWER`
+
+| ⚔️ Sumber Power | Pencapaian | Level |
+|---|---|---|
+| 🏗️ **Building Power** | 15 praktikum Sistem Operasi (Linux/Ubuntu) | `Lv. 15` |
+| 🔬 **Research Power** | 13+ bab praktikum Basis Data (Oracle SQL) | `Lv. 13` |
+| 🏹 **Troop Power** | 10 modul Desain & Pemrograman Web | `Lv. 10` |
+| 🛡️ **Defense Power** | 10 bab Praktikum Jaringan Komputer | `Lv. 10` |
+| 🧙 **Commander Power** | 9 bab Pemrograman Berorientasi Objek (Java) | `Lv. 9` |
+| 🏰 **Territories** | 6 proyek ditaklukkan | `6 / ∞` |
+
+<p align="center"><b>👑 TOTAL KINGDOM POWER: 63 LEVEL • STILL EXPANDING ⚔️</b></p>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&bg_color=1a0f0a&title_color=d4af37&icon_color=c0392b&text_color=f5e6c8&custom_title=Kingdom%20Power" />
@@ -133,20 +144,9 @@ Rangkaian 15 praktikum Sistem Operasi di Linux/Ubuntu, plus video tutorial tenta
 
 ## 🏆 `HALL OF HONOR`
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=gruvbox&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
-</p>
-
-## 🗺️ `CONQUEST MAP`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake.svg" />
-  </picture>
-</p>
-
----
+<a href="https://github.com/prabu-1945?tab=repositories">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0a0a,50:8b0000,100:d4af37&height=230&section=header&text=SOON&fontSize=52&fontColor=f5e6c8&fontAlignY=38&desc=%E2%9A%94%EF%B8%8F%20Builder%20of%20Code%20%E2%80%A2%20Conqueror%20of%20Deadlines%20%E2%9A%94%EF%B8%8F&descAlignY=60&descSize=17&animation=fadeIn" />
+</a>
 
 ## 🤝 `JOIN MY ALLIANCE`
 
