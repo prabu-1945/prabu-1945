@@ -116,32 +116,11 @@ Rangkaian 15 praktikum Sistem Operasi di Linux/Ubuntu, plus video tutorial tenta
 
 ---
 
-## 📊 `PERFORMANCE MONITOR`
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff00cc&icon_color=00e5ff&text_color=ffffff" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff00cc&text_color=ffffff" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=USERNAME&theme=radical&hide_border=true&background=0d1117&ring=ff00cc&fire=00e5ff&currStreakLabel=00e5ff" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&bg_color=0d1117&color=00e5ff&line=ff00cc&point=ffffff&area=true&hide_border=true" />
-</p>
-
-## 🏆 `TROPHY CABINET`
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
-</p>
-
 ## 🐍 `CONTRIBUTION SNAKE`
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prabu-1945/prabu-1945/output/github-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake.svg" />
   </picture>
 </p>
@@ -151,8 +130,8 @@ Rangkaian 15 praktikum Sistem Operasi di Linux/Ubuntu, plus video tutorial tenta
 ## 🕹️ `CONNECT — Join My Party`
 
 <p align="center">
-  <a href="mailto:EMAIL@KAMU.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=ff00cc" /></a>
-  <a href="https://instagram.com/engwd"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=ff00cc" /></a>
+  <a href="mailto:prabusang531@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=ff00cc" /></a>
+  <a href="https://www.instagram.com/engwd_?evlk=MXV2YTRueTFvZjg2bw=="><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=ff00cc" /></a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:7a00ff,100:ff00cc&height=120&section=footer&text=GG%20WP%20%E2%80%94%20Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&fontAlignY=70" />
