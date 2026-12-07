@@ -22,7 +22,7 @@
 [ PLAYER     ] SANG PRABU WARKU DHARA
 [ CLASS      ] Student Developer @ Universitas Riau
 [ MAIN ROLE  ] Backend & Database  |  Sub-role: Web Dev, Networking
-[ CURRENT    ] Grinding Laravel, Oracle SQL, dan Linux
+[ CURRENT    ] Grinding Laravel, SQL, dan Linux
 [ GOAL       ] Level up jadi Full-Stack Developer 🚀
 [ RGB MODE   ] ON 🌈
 ```
