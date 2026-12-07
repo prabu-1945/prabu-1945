@@ -2,7 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00cc,50:7a00ff,100:00e5ff&height=220&section=header&text=SANG%20PRABU%20WARKU%20DHARA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Press%20START%20to%20continue_&descAlignY=60&descSize=18&animation=twinkling" />
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
+  <a href="https://github.com/prabu-1945?tab=repositories">
     <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=%3E+Booting+system...+%E2%9C%94;%3E+Loading+Java%2C+Laravel%2C+Oracle+SQL...;%3E+Network+online%3A+Cisco+Packet+Tracer+%E2%9C%94;%3E+Player+ready.+Let's+build+something!" alt="Typing SVG" />
   </a>
 </p>
