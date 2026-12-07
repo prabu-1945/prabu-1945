@@ -35,13 +35,13 @@
 
 | Pasukan | Unit | Peran di Medan Perang |
 |---|---|---|
-| 🛡️ **Infantry** | `Java` | Garis depan — OOP, enkapsulasi, pewarisan, polimorfisme, interface |
-| 🏹 **Archers** | `HTML` · `CSS` · `JavaScript` | Menyerang dari jauh — membangun tampilan web |
+| 🛡️ **Infantry** | `Java` |  — OOP, enkapsulasi, pewarisan, polimorfisme, interface |
+| 🏹 **Archers** | `HTML` · `CSS` · `JavaScript` | — membangun tampilan web |
 | 🐎 **Cavalry** | `Laravel` · `PHP` | Pasukan cepat — MVC, controller, routing, Blade |
-| 💣 **Siege** | `Oracle SQL` · `MySQL` · `Oracle APEX` | Menghancurkan data besar — DDL, DML, TCL, JOIN, ERD |
-| 🔭 **Scouts** | `Cisco Packet Tracer` | Pengintai jaringan — VLSM, static routing, WAN |
-| 🧱 **Builders** | `Linux / Ubuntu` | Membangun fondasi kota — shell, sistem operasi, keamanan OS |
-| 🧙 **Commander** | Kompleksitas Algoritma | Ahli strategi — Backtracking, Knapsack |
+| 💣 **Siege** | `Oracle SQL` · `MySQL` · `Oracle APEX` | — DDL, DML, TCL, JOIN, ERD |
+| 🔭 **Scouts** | `Cisco Packet Tracer` | — VLSM, static routing, WAN |
+| 🧱 **Builders** | `Linux / Ubuntu` | — shell, sistem operasi, keamanan OS |
+| 🧙 **Commander** | Kompleksitas Algoritma | — Backtracking, Knapsack |
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,html,css,js,php,laravel,mysql,linux,ubuntu,git,github,vscode,idea&perline=13&theme=dark" />
