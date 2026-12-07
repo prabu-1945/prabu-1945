@@ -1,5 +1,5 @@
 <!-- ======================= HEADER RGB ======================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00cc,50:7a00ff,100:00e5ff&height=220&section=header&text=NAMA%20KAMU&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Press%20START%20to%20continue_&descAlignY=60&descSize=18&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00cc,50:7a00ff,100:00e5ff&height=220&section=header&text=SANG%20PRABU%20WARKU%20DHARA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Press%20START%20to%20continue_&descAlignY=60&descSize=18&animation=twinkling" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
